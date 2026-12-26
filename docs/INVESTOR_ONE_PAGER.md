@@ -19,7 +19,7 @@ Kategorie początkowe: naprawy samochodów, rowerów, AGD i RTV, sprzątanie, pr
 
 ## Główna aplikacja — stan implementacji
 
-Repozytorium: `ROchucki/fix-spacebook`. Podstawa kontroli kodu: commit `f39b3ae`.
+Repozytorium: `JUNIBOOST/fix-spacebook`. Podstawa kontroli kodu: commit `f39b3ae`.
 
 Frontend HTML, CSS i JavaScript obejmuje:
 - Stronę startową, kategorie i podkategorie oraz kod filtrowania kart kategorii.
@@ -33,7 +33,7 @@ Istnienie kodu nie oznacza potwierdzenia poprawności konfiguracji bazy, przypis
 
 ## Osobne demo i hosting
 
-Osobne repozytorium demo: `ROchucki/fix-spacebook-frontend-demo`. Punkt odniesienia: `demo-baseline-2026-10-07`. Aktualnego stanu demo nie sprawdzono; nie przypisujemy mu funkcji głównej aplikacji. Nie potwierdzono adresu działającego demo online.
+Osobne repozytorium demo: `JUNIBOOST/fix-spacebook-frontend-demo`. Punkt odniesienia: `demo-baseline-2026-10-07`. Aktualnego stanu demo nie sprawdzono; nie przypisujemy mu funkcji głównej aplikacji. Nie potwierdzono adresu działającego demo online.
 
 Według informacji właściciela odnotowanej w przekazanym pakiecie z 2026-10-19 hosting jest przygotowany, ale podpięcie i wdrożenie pozostają wstrzymane. Konfiguracji nie zweryfikowano. Push do GitHub nie potwierdza publicznego wdrożenia.
 
