@@ -26,7 +26,7 @@ Otworz `http://127.0.0.1:8000` na tym samym telefonie. Serwer zatrzymasz przez C
 
 Kod kont i wysylania zlecen do tabeli `jobs` istnieje. Nie oznacza to potwierdzenia poprawnosci konfiguracji bazy, RLS ani trwalosci danych. Formularz wykonawcy tworzy tylko podglad, bez zapisu do bazy. Nie ma tu kompletnego procesu odpowiedzi i prywatnej rozmowy ani gotowej wersji PWA/APK.
 
-Biezacy punkt kontrolny: `../docs/PROJECT_CONTEXT.md`. Zakres MVP: `../docs/14-ZAKRES_MVP_I_DOSTEP.md`. Osobne repo demo: `ROchucki/fix-spacebook-frontend-demo`; nie nalezy utozsamiac jego stanu z tym katalogiem.
+Biezacy punkt kontrolny: `../docs/PROJECT_CONTEXT.md`. Zakres MVP: `../docs/14-ZAKRES_MVP_I_DOSTEP.md`. Osobne repo demo: `JUNIBOOST/fix-spacebook-frontend-demo`; nie nalezy utozsamiac jego stanu z tym katalogiem.
 
 ## Kontrola warstwy prezentacyjnej — 2026-10-21
 
