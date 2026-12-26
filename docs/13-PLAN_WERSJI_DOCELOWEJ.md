@@ -6,9 +6,9 @@ Data ustalenia: 2026-10-06. Aktualizacja: 2026-10-19.
 
 Zatwierdzono budowę aplikacji docelowej etapami. Dokument `02-ZAKRES_PIERWSZEJ_WERSJI.md` opisuje wcześniejszy etap przygotowania dokumentacji. Zakres MVP i zasady dostępu zatwierdzono 2026-10-06 w `14-ZAKRES_MVP_I_DOSTEP.md`.
 
-Główna aplikacja znajduje się w `ROchucki/fix-spacebook`, na gałęzi `main`. Stan implementacji opisany poniżej odnosi się do kodu z commita `f39b3ae`, nie do osobnego demo.
+Główna aplikacja znajduje się w `JUNIBOOST/fix-spacebook`, na gałęzi `main`. Stan implementacji opisany poniżej odnosi się do kodu z commita `f39b3ae`, nie do osobnego demo.
 
-Demo znajduje się w `ROchucki/fix-spacebook-frontend-demo`. Punkt odniesienia: `demo-baseline-2026-10-07`; ostatni historycznie odnotowany commit: `2bd7b14`. Bieżącego działania i stanu demo nie sprawdzono podczas tej kontroli.
+Demo znajduje się w `JUNIBOOST/fix-spacebook-frontend-demo`. Punkt odniesienia: `demo-baseline-2026-10-07`; ostatni historycznie odnotowany commit: `2bd7b14`. Bieżącego działania i stanu demo nie sprawdzono podczas tej kontroli.
 
 ## Implementacja a potwierdzenie działania
 
