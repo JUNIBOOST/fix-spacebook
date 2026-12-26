@@ -116,10 +116,10 @@ Popyt oraz model przychodów nie są jeszcze zweryfikowane.
 ## 9. Organizacja projektu
 
 Główne repozytorium:
-ROchucki/fix-spacebook
+JUNIBOOST/fix-spacebook
 
 Repozytorium demonstracyjnego frontendu:
-ROchucki/fix-spacebook-frontend-demo
+JUNIBOOST/fix-spacebook-frontend-demo
 
 Dokumenty odniesienia:
 - docs/PROJECT_CONTEXT.md — punkt kontrolny projektu.
