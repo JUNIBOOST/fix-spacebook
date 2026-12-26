@@ -57,7 +57,7 @@ W lokalnym klonie wystepuje tez `.git/`; nie jest katalogiem tresci projektu wer
 | `docs/INVESTOR_ONE_PAGER.md` | Opis dla inwestora |
 | `backend/`, `infra/`, `tests/` | Katalogi projektu; sama obecnosc nie potwierdza gotowej implementacji |
 
-`ZASADY_WSPOLNEJ_PRACY.md` nie byl dostepny w katalogu glownym podczas kontroli. Nie wpisujemy go jako istniejacego pliku ani nie odtwarzamy tresci. Osobne demo `ROchucki/fix-spacebook-frontend-demo` nie jest podkatalogiem glownego repozytorium.
+`ZASADY_WSPOLNEJ_PRACY.md` nie byl dostepny w katalogu glownym podczas kontroli. Nie wpisujemy go jako istniejacego pliku ani nie odtwarzamy tresci. Osobne demo `JUNIBOOST/fix-spacebook-frontend-demo` nie jest podkatalogiem glownego repozytorium.
 
 ## Zasady nazw i aktualizacji
 
