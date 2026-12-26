@@ -24,7 +24,7 @@ Obecnosc kodu nie potwierdza konfiguracji tabel, przypisania wlasciciela i daty,
 
 ## Osobne demo
 
-Repozytorium: `ROchucki/fix-spacebook-frontend-demo`. Punkt odniesienia: `demo-baseline-2026-10-07`. Biezacego stanu demo nie sprawdzono podczas tej kontroli. Nie przenosimy na nie automatycznie informacji o funkcjach glownej aplikacji ani odwrotnie. Historyczne ograniczenia demo opisuje punkt kontrolny.
+Repozytorium: `JUNIBOOST/fix-spacebook-frontend-demo`. Punkt odniesienia: `demo-baseline-2026-10-07`. Biezacego stanu demo nie sprawdzono podczas tej kontroli. Nie przenosimy na nie automatycznie informacji o funkcjach glownej aplikacji ani odwrotnie. Historyczne ograniczenia demo opisuje punkt kontrolny.
 
 ## Plan funkcjonalnego MVP
 
