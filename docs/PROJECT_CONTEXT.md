@@ -6,8 +6,8 @@ Aktualizacja: 2026-12-09.
 
 Platforma usług lokalnych dla osób prywatnych i gospodarstw domowych; wykonawcami mogą być osoby i firmy. Start w Polsce, docelowo kolejne rynki europejskie i światowe. Zasięg globalny jest celem, nie obecną dostępnością. Docelowo web i Android, nie osobista baza wiedzy.
 
-- Główne repo: `ROchucki/fix-spacebook`, `main`, lokalnie `~/fix-spacebook`.
-- Osobne demo: `ROchucki/fix-spacebook-frontend-demo`; historyczna ścieżka `~/fix-spacebook-frontend-demo`.
+- Główne repo: `JUNIBOOST/fix-spacebook`, `main`, lokalnie `~/fix-spacebook`.
+- Osobne demo: `JUNIBOOST/fix-spacebook-frontend-demo`; historyczna ścieżka `~/fix-spacebook-frontend-demo`.
 - Punkt odniesienia demo: `demo-baseline-2026-10-07`; historyczny commit `2bd7b14`. Bieżącego demo nie sprawdzono ani nie zmieniono.
 - Android i Termux bez roota. Podgląd: `../frontend/README.md`; sesja Git: `06-START_W_TERMUXIE.md`.
 
